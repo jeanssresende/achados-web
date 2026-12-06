@@ -1,5 +1,3 @@
-# Achados (versão web)
+# Arquivado
 
-App pronto para instalar no iPhone pelo Safari (Compartilhar › Adicionar à Tela de Início).
-
-Este repositório contém só o app compilado. A chave da API e os dados ficam apenas no aparelho de quem usa.
+O Achados agora é um artefato no Claude, ligado à tabela do Notion. Este repositório foi esvaziado.
